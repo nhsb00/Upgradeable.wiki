@@ -1,4 +1,4 @@
 Welcome to the Upgradeable wiki!
 
-* [MVP List](https://github.com/nhsb00/Upgradeable.wiki.git)
+* [MVP List](https://github.com/nhsb00/Upgradeable/wiki/MVP-List)
 * [Schema](https://github.com/nhsb00/Upgradeable/wiki/Schema)
