@@ -7,6 +7,7 @@ Our components are organized as follows:
          * `login/signup`
       * (main component)
       * `Footer`
+
 The following routes in App will render between the `NavBar` and the `Footer`. 
 * `/`
    * `Home`
