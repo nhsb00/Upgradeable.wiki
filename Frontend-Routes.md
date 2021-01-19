@@ -23,8 +23,9 @@ The following routes in App will render between the `NavBar` and the `Footer`.
    * `CategoriesIndex`
 * `/projects`
    * `ProjectsIndex`
+      * `ProjectsIndexItem`
 * `/projects/create`
-   * `ProjectsForm`
+   * `ProjectsCreateForm`
 * `/projects/:id`
    * `ProjectShow`
       * `StepsIndex`
@@ -44,4 +45,5 @@ The following routes in App will render between the `NavBar` and the `Footer`.
    * `AddStepBody`
 * `/projects/search`
    * `ProjectsIndex`
+      * `ProjectsIndexItem`
 
