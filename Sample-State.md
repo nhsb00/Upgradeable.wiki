@@ -77,9 +77,10 @@
             }
             2:{
                 id: 2,
+                parent_comment_id: 1,
                 project_id: 3,
                 user_id: 1,
-                body: "I should get an espresso machine."
+                body: "I will, once I get an espresso machine."
             }
          }
     },
