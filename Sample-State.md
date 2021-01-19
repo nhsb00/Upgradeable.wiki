@@ -19,6 +19,7 @@
                 user_id: 1,
                 category: "code",
                 title: "MVP List and Schema",
+                imageUrl: "https://pm1.narvii.com/6373/fdeba7755b87b04a45e0b8ba269e2371c33f8b6f_hq.jpg"
                 description: "tip, know-hows, and caution...",
                 follows: 0
             }
@@ -35,6 +36,7 @@
                 user_id: 1,
                 category: "cook",
                 title: "How to make coffee",
+                videoUrl: "https://www.youtube.com/watch?v=dTwGkUUF2aA"
                 description: "ingredients",
                 follows: 999
             }
@@ -50,6 +52,7 @@
                 id: 2,
                 project_id: 1,
                 step_name: "Step2: MVP list",
+                imageUrl: "https://pm1.narvii.com/6373/fdeba7755b87b04a45e0b8ba269e2371c33f8b6f_hq.jpg"
                 description: ""
             }
             5: {
@@ -78,17 +81,17 @@
                 user_id: 1,
                 body: "I should get an espresso machine."
             }
-        },
-        ui: {
-            loading: true/false,
-        },
-        errors: {
-            login: ["Username or password incorrect"],
-            Project: ["Project Title cannot be blank"],
-            Step: ["Step name cannot be blank"],
-            Comment: ["You must be logged in"]
-        },
-        session: {currentUUserID: 1}
-    }
+         }
+    },
+    ui: {
+        loading: true/false,
+    },
+    errors: {
+        login: ["Username or password incorrect"],
+        Project: ["Project Title cannot be blank"],
+        Step: ["Step name cannot be blank"],
+        Comment: ["You must be logged in"]
+    },
+    session: {currentUUserID: 1}
 }
 ```
