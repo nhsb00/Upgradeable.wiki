@@ -26,7 +26,8 @@ Upgradeables, a Instructables clone, is an learnable website that users can uplo
 * Login user can reply on comments.
 
 ### 6. Adding photos and videos to projects
-* Login user can add, change, and/or delete a picture or a video per project and per a step on its own projects.
+* Login user can add, change, and/or delete a picture or a video per project on its own projects.
+* Login user can add, change, and/or delete a picture per a step on its own projects.
  
 ### 7. Searching projects by keyword
 * create search bar so user can search project by keyword.
