@@ -52,7 +52,7 @@
 | `parent_comment_id` | integer   | indexed                        |
 | `user_id`           | integer   | not null, indexed, foreign key |
 | `project_id`        | integer   | not null, indexed, foreign key |
-| `comment`           | string    | not null                       |
+| `body`              | string    | not null                       |
 | `created_at`        | datetime  | not null                       |
 | `updated_at`        | datetime  | not null                       |
 * index on `user_id`, `project_id`, and `parent_comment_id`
