@@ -26,7 +26,8 @@ The following routes in App will render between the `NavBar` and the `Footer`.
       * `ProjectsIndexItem`
 * `/projects/create`
    * `ProjectCreateForm`
-      * `Add Title, image or video, and description`
+      * `Add Title`
+         * `Add image or video, and description`
          * `Add Step include image, body`
 * `/projects/:id`
    * `ProjectShow`
